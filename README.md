@@ -3,10 +3,10 @@ I am an incoming PhD student in Computer Science at Northwestern University.
 
 My research lies at the intersection of ubiquitous computing, plant biology, and education, with a focus on building deployable sensing platforms that make biological and environmental processes observable, interpretable, and interactive.
 
-## Links
+### Links
 - [Google Scholar](https://scholar.google.com/citations?user=hwf5-gUAAAAJ&hl=en)
 - [Homepage](https://qitong-li.github.io/)
-- 小红书：[もも🍑](https://www.xiaohongshu.com/user/profile/61a7adaf000000001000ffc7)（8045148144）
+- 小红书：[もも🍑](https://www.xiaohongshu.com/user/profile/61a7adaf000000001000ffc7)
 
 <!--
 **qitong-li/qitong-li** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
