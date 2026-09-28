@@ -1,5 +1,5 @@
 ## Hi there 👋
-I am an incoming PhD student in Computer Science at Northwestern University.
+I am a PhD student in Computer Science at Northwestern University.
 
 My research lies at the intersection of ubiquitous computing, plant biology, and education, with a focus on building deployable sensing platforms that make biological and environmental processes observable, interpretable, and interactive.
 
